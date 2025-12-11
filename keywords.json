@@ -1,0 +1,16 @@
+{
+  "positive": [
+    "good",
+    "great",
+    "awesome",
+    "happy",
+    "love"
+  ],
+  "negative": [
+    "bad",
+    "terrible",
+    "hate",
+    "sad",
+    "angry"
+  ]
+}
